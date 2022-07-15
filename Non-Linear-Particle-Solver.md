@@ -1,0 +1,1 @@
+The Non-Linear Particle Solver (NL-PartSol) is a Material Point Method code based in the Local Maximum-Entropy shape functions
